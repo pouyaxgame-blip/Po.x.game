@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>GDL GAMES | مرکز دانلود بازی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">G</span><span>GDL<span class="red"> GAMES</span></span></a>
+  <nav><a href="#games">بازی‌ها</a><a href="#upload">ارسال بازی</a></nav>
+  <a class="header-btn" href="#games">شروع گشت‌وگذار <b>↙</b></a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><i></i> دنیای بازی‌ها، یک‌جا</div>
+    <h1>بازی بعدی‌ات<br>اینجاست<span class="red">.</span></h1>
+    <p>بازی‌های موردعلاقه‌ات را پیدا کن، معرفی کن و با بقیه گیمرها به اشتراک بگذار.</p>
+    <div class="hero-actions"><a class="primary" href="#games">دیدن بازی‌ها <span>←</span></a><a class="secondary" href="#upload">آپلود بازی</a></div>
+    <div class="mini-stats"><div><strong id="gameCount">۰</strong><small>بازی در سایت</small></div><div><strong>GDL</strong><small>برای گیمرها</small></div></div>
+  </div>
+  <div class="hero-art">
+    <div class="glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="controller"><div class="pad">✣</div><div class="sticks"><i></i><i></i></div><div class="buttons"><b>×</b><b>●</b><b>◆</b><b>■</b></div></div>
+    <div class="float-tag tag-top">LEVEL UP <span>↗</span></div><div class="float-tag tag-bottom"><i></i> GAME ON</div>
+  </div>
+</section>
+<div class="ticker"><span>PLAY</span> <b>✦</b> <span>DOWNLOAD</span> <b>✦</b> <span>SHARE</span> <b>✦</b> <span>REPEAT</span> <b>✦</b> <span>PLAY</span></div>
+<section class="games-section" id="games">
+  <div class="section-head"><div><div class="eyebrow">LIBRARY / 01</div><h2>کتابخانه <span class="red">بازی‌ها</span></h2><p>بازی موردنظرت را انتخاب و دانلود کن.</p></div><div class="search-wrap"><span>⌕</span><input id="search" placeholder="جست‌وجوی بازی..." aria-label="جست‌وجوی بازی"></div></div>
+  <div id="gamesGrid" class="games-grid"><div class="empty">در حال بارگذاری بازی‌ها...</div></div>
+</section>
+<section class="upload-section" id="upload">
+  <div class="upload-copy"><div class="eyebrow">COMMUNITY / 02</div><h2>بازی خودت رو<br><span class="orange">به اشتراک بذار.</span></h2><p>فایل بازی‌ات را بارگذاری کن تا بعد از انتشار، بقیه هم بتوانند آن را دریافت کنند.</p><div class="upload-note">فقط فایل‌هایی را آپلود کن که حق انتشارشان را داری.</div></div>
+  <form id="uploadForm" class="upload-card">
+    <div class="lock">⬡</div><h3>آپلود بازی جدید</h3><p>فایل را انتخاب کن و رمز مدیریت را وارد کن.</p>
+    <label class="file-pick" for="gameFile"><span>＋</span><b id="fileName">انتخاب فایل بازی</b><small>ZIP · APK · EXE · MSI · 7Z / حداکثر ۲۰۰ مگابایت</small></label>
+    <input id="gameFile" type="file" name="game" accept=".zip,.apk,.exe,.msi,.7z" required>
+    <input id="adminKey" class="key-input" type="password" placeholder="رمز مدیریت سایت" required>
+    <button class="primary full" type="submit">بارگذاری بازی <span>↗</span></button>
+    <div id="uploadStatus" class="status" role="status"></div>
+  </form>
+</section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">G</span><span>GDL<span class="red"> GAMES</span></span></a><span>ساخته‌شده برای دنیای گیمرها <b>✦</b></span><span>© GDL GAMES</span></footer>
+<script src="app.js"></script>
+</body></html>
